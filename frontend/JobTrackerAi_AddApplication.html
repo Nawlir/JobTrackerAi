@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            JobTracker.Ai - Add Application
+        </title>
+        <link rel = "stylesheet" href = "styles.css">
+    </head>
+
+<div class="navbar">
+            <div class ="menu">
+                <a href = "JobTrackerAi_Home.html">Home</a>
+                <a href = "JobTrackerAi_Signup.html">Registration</a>
+                <a href = "JobTrackerAi_Recovery.html">Account Recovery</a>
+                <a href = "JobTrackerAi_Login.html">Login</a>
+            </div>    
+        </div>
+    <body>
+        <h1 id="Title" onclick="location.href='JobTrackerAi_Home.html'">
+            JobTracker.Ai
+        </h1>
+
+        <label id="Company_Name"><b>
+            Company Name*
+        </b></label>
+        <label id="Job_Title"><b>
+            Job Title*
+        </b></label>
+        <label id="Application_Date"><b>
+            Application Date*
+        </b></label>
+
+        <input type="text" id="Enter_Name" required>
+        <input type="text" id="Enter_Title" required>
+        <input type="date" id="Enter_Date" required>
+
+        <button id="Insert_Application" onclick="addApp()">
+            Add Application
+        </button>       
+
+        <script src="script.js"></script>
+
+
+    </body>
+    
+</html>

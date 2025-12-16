@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            JobTracker.Ai - Home
+        </title>
+        <link rel = "stylesheet" href = "styles.css">
+        <script src = "script.js"></script>
+    </head>
+   <div class="navbar">
+            <div class ="menu">
+                <a href = "JobTrackerAi_Home.html">Home</a>
+                <a href = "JobTrackerAi_Signup.html">Registration</a>
+                <a href = "JobTrackerAi_Recovery.html">Account Recovery</a>
+                <a href = "JobTrackerAi_Login.html">Login</a>
+            </div>    
+        </div>
+
+
+    <body>
+        <h1 id="Title" onclick="location.href='JobTrackerAi_Home.html'">
+            JobTracker.Ai
+        </h1>
+
+        <h3 id="Welcome">
+            Welcome Back, username!
+        </h3> 
+
+        <div class="Table_Container">
+            <table id="Table">
+                <thead>
+                    <tr>
+                        <th><b>Company</b></th>
+                        <th><b>Job Title</b></th>
+                        <th><b>Application Date</b></th>
+                        <th><b>Status</b></th>
+                    </tr> 
+                </thead>
+                
+                <tbody id="Table_Body">
+                    <tr id="Entry" onclick="location.href='JobTrackerAi_EditApplication.html'">
+                        <td>Company 1</td>
+                        <td>Job Title 1</td>
+                        <td>11-Nov-2025</td>
+                        <td id="submitted">Submitted</td>
+                    </tr>
+
+                    <tr id="Entry" onclick="location.href='JobTrackerAi_EditApplication.html'">
+                        <td>Company 2</td>
+                        <td>Job Title 2</td>
+                        <td>10-Nov-2025</td>
+                        <td id="rejected">Rejected</td>
+                    </tr>
+
+                    <tr id="Entry" onclick="location.href='JobTrackerAi_EditApplication.html'">
+                        <td>Company 3</td>
+                        <td>Job Title 3</td>
+                        <td>10-Nov-2025</td>
+                        <td id="submitted">Submitted</td>
+                    </tr>
+
+                    <tr id="Entry" onclick="location.href='JobTrackerAi_EditApplication.html'">
+                        <td>Company 4</td>
+                        <td>Job Title 4</td>
+                        <td>8-Nov-2025</td>
+                        <td id="submitted">Submitted</td>
+                    </tr>
+
+                    <tr id="Entry" onclick="location.href='JobTrackerAi_EditApplication.html'">
+                        <td>Company 5</td>
+                        <td>Job Title 5</td>
+                        <td>8-Nov-2025</td>
+                        <td id="rejected">Rejected</td>
+                    </tr>
+
+                    <tr id="Entry" onclick="location.href='JobTrackerAi_EditApplication.html'">
+                        <td>Company 6</td>
+                        <td>Job Title 6</td>
+                        <td>8-Nov-2025</td>
+                        <td id="submitted">Submitted</td>
+                    </tr>
+                    
+                    <tr id="Entry" onclick="location.href='JobTrackerAi_EditApplication.html'">
+                        <td>Company 7</td>
+                        <td>Job Title 7</td>
+                        <td>5-Nov-2025</td>
+                        <td id="interviewing">Interviewing</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+
+        <button id="Add_Application" onclick="location.href='JobTrackerAi_AddApplication.html'">
+            Add Application +
+        </button>
+
+        <div class = "Chat_Container">
+            <div id="Chat_Window">
+                <div id="Chat_Messages"></div>
+
+                <textarea id="Chat_Input"></textarea>
+                <button id="Chat_Send">send</button>
+            </div>
+
+            
+        </div>
+
+        <script>
+            loadDashboard();
+        </script>
+
+
+        <script src="script.js"></script>
+
+    </body>
+    
+</html>

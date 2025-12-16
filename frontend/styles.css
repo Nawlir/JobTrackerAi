@@ -1,0 +1,417 @@
+#Title{
+    position: relative;
+    left: 105px;
+    top: 60px;
+}
+
+#Welcome{
+    position: relative;
+    left: 105px;
+    top: 70px;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 10vh;
+}
+
+.menu{
+    display: flex;
+    gap: 10vh;
+    background-color: rgba(207, 207, 207, 0.089);
+    justify-content: center;
+    align-items: center;
+    width: 770px;
+    height: 50px;
+}
+
+.menu a{
+text-decoration: none;
+color: rgb(0, 0, 0);
+font-size: x-large;
+transition: all 0.5s ease;
+}
+
+
+.menu a:hover{
+    color: rgb(73, 97, 116);
+    text-decoration: underline;
+}
+
+html, body{
+    overflow:hidden;
+    height:100%;
+    width:100%;
+}
+
+.Table_Container{
+    max-height:575px;
+    max-width: 950px;
+    margin-top: 90px;
+    margin-left:120px;
+    overflow-y: scroll;
+}
+
+table{
+    width: 900px;
+    position: relative;
+    scroll-behavior: smooth;
+}
+
+th{
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+    position:sticky;
+    top:0;
+    margin: 200px;
+    background-color: white;
+}
+
+td{
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+}
+
+#Add_Application{
+    position: fixed;
+    left: 510px;
+    bottom: 0;
+    margin-bottom: 20px;
+    border: none;
+    background-color: white;
+    font-size: 20px;
+}
+
+button:hover{
+    opacity: 50%;
+    cursor:pointer;
+}
+
+h1:hover{
+    cursor:pointer;
+}
+
+tbody{
+    text-align: center;
+}
+
+#Entry:hover{
+    opacity:50%;
+    cursor:pointer;
+}
+
+#rejected{
+    color:white;
+    background-color: #D22828;
+    border-radius: 10px;
+}
+
+#interviewing{
+    color:white;
+    background-color: #D2CC28;
+    border-radius: 10px;
+}
+
+#submitted{
+    color:white;
+    background-color: #2893D2;
+    border-radius: 10px;
+}
+
+#offered{
+    color:white;
+    background-color: #4FD228;
+    border-radius: 10px;
+}
+
+#Company_Name{
+    position:fixed;
+    left: 600px;
+    top: 200px;
+}
+
+#Job_Title{
+    position:fixed;
+    left: 600px;
+    top: 300px;
+}
+
+#Application_Date{
+    position:fixed;
+    left: 600px;
+    top: 400px;
+}
+
+#Application_Status{
+    position:fixed;
+    left: 600px;
+    top: 500px;
+}
+
+input{
+    width:200px;
+    height:20px;
+    margin-top:-20px;
+}
+
+select{
+    width:200px;
+    height:20px;
+    margin-top:-20px;
+}
+
+#Enter_Name{
+    position:fixed;
+    left: 600px;
+    top: 250px;
+}
+
+#Enter_Title{
+    position:fixed;
+    left: 600px;
+    top: 350px;
+}
+
+#Enter_Date{
+    position:fixed;
+    left: 600px;
+    top: 450px;
+}
+
+#Enter_Status{
+    position:fixed;
+    left: 600px;
+    top: 550px;
+}
+
+#Insert_Application{
+    position:fixed;
+    left:650px;
+    top:500px;
+    border-radius:10px;
+    padding:5px;
+}
+
+#Update_Application{
+    position:fixed;
+    left:680px;
+    top:600px;
+    border-radius:10px;
+    padding:5px;
+}
+
+#Cancel{
+    position:fixed;
+    left:685px;
+    top:650px;
+    background-color: white;
+    border-color: white;
+    border-width:0;
+    padding:5px;
+}
+
+#Delete{
+    position:fixed;
+    left:1000px;
+    top:200px;
+    padding:5px;
+    border-radius: 10px;
+}
+
+.Chat_Container{
+    border: 2px solid black;
+    border-radius: 15px;
+    width: 350px;
+    height: 600px;
+    position: fixed;
+    top: 150px;
+    left: 1125px;
+    display: flex;
+    align-items: flex-end;
+    align-content: center;
+    padding-bottom: 10px;
+}
+
+#Chat_Input{
+    flex-direction: column;
+    width: 300px;
+    height: 150px;
+    border-radius: 10px;
+    margin-left: 15px;
+    vertical-align: top;
+    padding: 10px;
+}
+
+#Chat_Send {
+    flex-direction: column;
+    margin-right: 10px;
+    margin-bottom: 5px;
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    vertical-align: top;
+    padding: 10px;
+    background-color: white;
+}
+
+#Chat_Messages {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+#Uname{
+    position:fixed;
+    left: 600px;
+    top: 200px;
+}
+#Password{
+    position:fixed;
+    left: 600px;
+    top: 300px;
+}
+#Enter_Username{
+    position:fixed;
+    left: 600px;
+    top: 250px;
+}
+
+#Enter_Password{
+    position:fixed;
+    left: 600px;
+    top: 350px;
+}
+#Login{
+    position:fixed;
+    left:650px;
+    top:400px;
+    border-radius:10px;
+    padding:5px;
+}
+p1{ position: fixed;
+    left: 550px;
+    bottom: 0;
+    margin-bottom: 150px;
+    border: none;
+    text-align: center;
+
+}
+p2{ position: fixed;
+    left: 650px;
+    bottom: 0;
+    margin-bottom: 130px;
+    border: none;
+    text-align: center;
+
+}
+#Signup{
+    position: relative;
+    left: 105px;
+    top: 70px;
+}
+#Create_Usern{
+    position:fixed;
+    left: 600px;
+    top: 200px;
+}
+
+#Create_Password{
+    position:fixed;
+    left: 600px;
+    top: 300px;
+}
+
+#Confirm_Password{
+    position:fixed;
+    left: 600px;
+    top: 400px;
+}
+#Recovery_Email{
+    position:fixed;
+    left: 600px;
+    top: 500px;
+}
+#Enter_Uname{
+    position:fixed;
+    left: 600px;
+    top: 250px;
+}
+
+#Enter_Pass{
+    position:fixed;
+    left: 600px;
+    top: 350px;
+}
+
+#Reenter_Password{
+    position:fixed;
+    left: 600px;
+    top: 450px;
+}
+#Enter_RecoveryEmail{
+    position: fixed;
+    left: 600px;
+    top: 550px;
+}
+#Create{
+    position:fixed;
+    left:700px;
+    top:600px;
+    border-radius:10px;
+    padding:5px;
+}
+#Email_Recovery{
+    position:fixed;
+    left: 610px;
+    top: 250px;
+}
+#Recover{
+    position:fixed;
+    left: 600px;
+    top: 300px;
+}
+#Recovery_Account{
+    position:fixed;
+    left: 630px;
+    top: 320px;
+}
+#Email_Sent{
+    position:fixed;
+    left: 600px;
+    top: 350px;
+}
+
+#Chat_Window {
+    border: 2px solid black;
+    border-radius: 15px;
+    width: 350px;
+    height: 600px;
+    position: fixed;
+    top: 150px;
+    left: 1125px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    padding-bottom: 10px;
+}
+
+.user-msg {
+    writing-mode: horizontal-tb;
+    text-orientation:sideways;
+    text-align: right;
+    background: #d0e8ff;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+.bot-msg {
+    writing-mode: horizontal-tb;
+    text-orientation: upright;
+    background: #eee;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 8px;
+}

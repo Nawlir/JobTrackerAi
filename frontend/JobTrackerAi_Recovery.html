@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>
+            JobTracker.Ai - Recovery
+        </title>
+        <link rel = "stylesheet" href = "styles.css">
+    </head>
+
+<div class="navbar">
+            <div class ="menu">
+                <a href = "JobTrackerAi_Home.html">Home</a>
+                <a href = "JobTrackerAi_Signup.html">Registration</a>
+                <a href = "JobTrackerAi_Recovery.html">Account Recovery</a>
+                <a href = "JobTrackerAi_Login.html">Login</a>
+            </div>    
+        </div>
+    <body>
+        <h1 id="Title" onclick="location.href='JobTrackerAi_Login.html'">
+            JobTracker.Ai
+        </h1>
+        <label id = "Email_Recovery"><b>
+            Recovery Email Address
+        </b>
+        </label>
+        
+        <input type="email" id="Recover" required>
+
+        <button id="Recovery_Account">
+            Recover Account
+        </button> 
+        <script>
+            const button = document.getElementById('Recovery_Account');
+            button.addEventListener('click',function(){
+                alert('Recovery Email Sent!');
+            });
+        </script>
+
+    <script src="script.js"></script>
+
+    </body>
+    </html>

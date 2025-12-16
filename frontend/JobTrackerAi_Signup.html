@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            JobTracker.Ai - SignUp
+        </title>
+        <link rel = "stylesheet" href = "styles.css">
+    </head>
+<div class="navbar">
+            <div class ="menu">
+                <a href = "JobTrackerAi_Home.html">Home</a>
+                <a href = "JobTrackerAi_Signup.html">Registration</a>
+                <a href = "JobTrackerAi_Recovery.html">Account Recovery</a>
+                <a href = "JobTrackerAi_Login.html">Login</a>
+            </div>    
+        </div>
+
+    <body>
+        <h1 id="Title" onclick="location.href='JobTrackerAi_Login.html'">
+            JobTracker.Ai
+        </h1>
+       <h2 id= "Signup">
+        SignUp
+       </h2>
+
+    
+        <label id="Create_Usern"><b>
+            Create Username
+        </b></label>
+         <label id="Create_Password"><b>
+            Create Password
+        </b></label>
+         <label id="Confirm_Password"><b>
+            Confirm Password
+        </b></label>
+         <label id="Recovery_Email"><b>
+            Recovery Email Address
+        </b></label>
+
+        <input type="text" id="Enter_Uname" required>
+        <input type="password" id="Enter_Pass" required>
+        <input type="password" id="Reenter_Password" required>
+        <input type="email" id="Enter_RecoveryEmail" required>
+
+         <button id="Create" onclick="signup()">
+            Create Account
+        </button> 
+
+        
+    <script src="script.js"></script>
+
+    </body>
+</html>
